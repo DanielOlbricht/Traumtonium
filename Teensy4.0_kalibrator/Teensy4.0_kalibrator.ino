@@ -16,7 +16,7 @@ void loop() {
   sumA3 += analogRead(A5);
   count++;
 
-  if (count >= 10) {
+  if (count >= 100) {
     Serial.print("pitch1: ");  Serial.println(sumA0 / count);
     Serial.print("press1L: "); Serial.println(sumA4 / count);
     Serial.print("press1R: "); Serial.println(sumA1 / count);
